@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu — SANCO Coffee</title>
+<meta name="description" content="Menu SANCO Coffee: kopi, minuman dingin, dan snack.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">SANCO</a>
+    <nav aria-label="Navigasi utama"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="menu.html" aria-current="page">Menu</a></li><li><a href="contact.html">Contact</a></li><li><a href="review.html">Review</a></li></ul></nav>
+  </div>
+</header>
+<main>
+<div class="page-head"><div class="wrap"><h1>Menu</h1><p>Biji kopi lokal, diseduh gaya Amerika. Semua minuman bisa panas atau dingin.</p></div></div>
+<section class="soft">
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="Kategori menu">
+      <button class="tab" role="tab" data-k="kopi" id="t-kopi" aria-controls="menu-grid" aria-selected="true">Kopi</button>
+      <button class="tab" role="tab" data-k="dingin" id="t-dingin" aria-controls="menu-grid" aria-selected="false">Cold &amp; Iced</button>
+      <button class="tab" role="tab" data-k="snack" id="t-snack" aria-controls="menu-grid" aria-selected="false">Snacks</button>
+    </div>
+    <div class="grid" id="menu-grid" role="tabpanel"></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 SANCO Coffee</span>
+    <span>Jl. Contoh Raya No. 12, Sidoarjo</span>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
